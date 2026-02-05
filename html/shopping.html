@@ -1,0 +1,45 @@
+<section class="shopping">
+  <div class="shopping-card">
+    <h1 class="shopping-title">Din inköpslista</h1>
+    <p class="shopping-subtitle">Lägg till varor och bocka av när du är klar.</p>
+
+    <form id="add-item-form" autocomplete="off">
+      <div class="add-row">
+        <label class="visually-hidden" for="add-item-text">Ny vara</label>
+        <input class="add-input" id="add-item-text" name="text" type="text" inputmode="text" placeholder="Skriv en vara…" required />
+        <button class="btn-add" id="btn-add-item" type="submit">Lägg till</button>
+      </div>
+
+      <button class="add-toggle" id="btn-add-more" type="button" aria-controls="add-fields" aria-expanded="false">Mer info</button>
+
+      <div class="add-fields" id="add-fields" aria-label="Valfria detaljer" hidden>
+        <div class="add-field">
+          <label class="add-label" for="add-item-antal">Antal (valfritt)</label>
+          <input class="add-input" id="add-item-antal" name="antal" type="number" inputmode="numeric" min="0" step="1" placeholder="t.ex. 2" />
+        </div>
+
+        <div class="add-field">
+          <label class="add-label" for="add-item-vikt">Vikt (valfritt)</label>
+          <input class="add-input" id="add-item-vikt" name="vikt" type="text" inputmode="text" placeholder="t.ex. 500 g" />
+        </div>
+
+        <div class="add-field">
+          <label class="add-label" for="add-item-marke">Märke (valfritt)</label>
+          <input class="add-input" id="add-item-marke" name="marke" type="text" inputmode="text" placeholder="t.ex. Arla" />
+        </div>
+
+        <div class="add-field add-field--wide">
+          <label class="add-label" for="add-item-bildUrl">Bild-URL (valfritt)</label>
+          <input class="add-input" id="add-item-bildUrl" name="bildUrl" type="url" inputmode="url" placeholder="https://…" />
+        </div>
+      </div>
+    </form>
+
+    <ul class="list" id="shopping-list"></ul>
+
+    <div class="status" id="status-area">
+      <div id="status-msg" role="status" aria-live="polite"></div>
+      <div id="status-err" class="status__error" role="alert" aria-live="assertive"></div>
+    </div>
+  </div>
+</section>

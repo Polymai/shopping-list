@@ -1,0 +1,66 @@
+<section class="auth">
+  <div class="auth-card">
+    <div class="auth-switch" role="tablist" aria-label="Autentisering">
+      <button class="auth-switch__tab" id="auth-tab-signin" type="button" role="tab" aria-selected="true" aria-controls="auth-panel-signin">Logga in</button>
+      <button class="auth-switch__tab" id="auth-tab-signup" type="button" role="tab" aria-selected="false" aria-controls="auth-panel-signup">Skapa konto</button>
+    </div>
+
+    <div class="auth-panels">
+      <section class="auth-section" id="auth-panel-signin" role="tabpanel" aria-labelledby="auth-tab-signin">
+        <h1 class="auth-title" id="auth-signin-title">Logga in</h1>
+        <p class="auth-subtitle">Använd ditt konto för att komma åt din inköpslista.</p>
+
+        <form id="sign-in-form">
+          <div class="form-row">
+            <label class="form-label" for="auth-email">E-post</label>
+            <input class="form-input" id="auth-email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="auth-password">Lösenord</label>
+            <input class="form-input" id="auth-password" name="password" type="password" autocomplete="current-password" required />
+          </div>
+
+          <div class="auth-actions">
+            <button class="btn-primary" id="btn-sign-in" type="submit">Logga in</button>
+          </div>
+
+          <p class="auth-note">Har du inget konto? Växla till “Skapa konto” ovan.</p>
+        </form>
+      </section>
+
+      <section class="auth-section" id="auth-panel-signup" role="tabpanel" aria-labelledby="auth-tab-signup" hidden="hidden">
+        <h2 class="signup-title" id="auth-signup-title">Skapa konto</h2>
+        <p class="signup-subtitle">Skapa ett nytt konto med e-post och lösenord.</p>
+
+        <form id="sign-up-form">
+          <div class="form-row">
+            <label class="form-label" for="signup-email">E-post</label>
+            <input class="form-input" id="signup-email" name="email" type="email" autocomplete="email" required />
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="signup-password">Lösenord</label>
+            <input class="form-input" id="signup-password" name="password" type="password" autocomplete="new-password" required />
+          </div>
+
+          <div class="form-row">
+            <label class="form-label" for="signup-password-2">Upprepa lösenord</label>
+            <input class="form-input" id="signup-password-2" name="password2" type="password" autocomplete="new-password" required />
+          </div>
+
+          <div class="auth-actions">
+            <button class="btn-primary" id="btn-sign-up" type="submit">Skapa konto</button>
+          </div>
+
+          <p class="auth-note">Om e-postbekräftelse krävs kan du behöva verifiera din adress innan du kan logga in.</p>
+        </form>
+      </section>
+    </div>
+
+    <div class="status" id="auth-status">
+      <div id="auth-status-msg" role="status" aria-live="polite"></div>
+      <div id="auth-status-err" class="status__error" role="alert" aria-live="assertive"></div>
+    </div>
+  </div>
+</section>
